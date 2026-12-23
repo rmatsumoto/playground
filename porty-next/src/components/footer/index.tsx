@@ -44,11 +44,11 @@ const Footer = () => {
 
       <div className="mx-auto w-full max-w-[72rem] px-6 py-16 md:px-10">
         <div className="grid gap-12 md:grid-cols-12">
-          <div className="md:col-span-7">
+          <div className="md:col-span-8">
             <p className="font-mono text-[0.68rem] uppercase tracking-[0.18em] text-foreground/50">
               &#x2198; Get in touch
             </p>
-            <p className="mt-5 max-w-xl font-display text-4xl leading-[1.05] tracking-tight md:text-5xl">
+            <p className="mt-5 max-w-2xl text-balance font-display text-4xl leading-[1.05] tracking-heading md:text-5xl">
               Do you want to have a chat?
             </p>
             <a

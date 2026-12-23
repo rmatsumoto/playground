@@ -70,13 +70,13 @@ const BootsReviewPage = async ({
       <header className="grid items-center gap-12 md:grid-cols-12">
         <div className="md:col-span-7">
           {/* @TODO add breadcrumbs */}
-          <h1 className="font-display text-[clamp(2.5rem,7vw,5.5rem)] leading-[0.98] tracking-[-0.02em]">
+          <h1 className="font-display text-[clamp(2.5rem,7vw,5.5rem)] leading-[0.98] tracking-heading">
             {title}
           </h1>
-          <p className="mt-8 font-display text-3xl tracking-tight text-foreground/70">
+          <p className="mt-8 font-display text-3xl tracking-heading text-foreground/70">
             {maker}
           </p>
-          <p className="font-display text-3xl tracking-tight text-foreground/70">
+          <p className="font-display text-3xl tracking-heading text-foreground/70">
             {model}
           </p>
 
@@ -118,7 +118,7 @@ const BootsReviewPage = async ({
       <div className="mt-16 border-t border-rule pt-16">
         {/* breakdown of score and details */}
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
-          <h2 className="font-display text-3xl tracking-tight md:text-4xl">
+          <h2 className="font-display text-3xl tracking-heading md:text-4xl">
             Score breakdown
           </h2>
           {scores.length > 0 && (
@@ -139,7 +139,7 @@ const BootsReviewPage = async ({
                 <p className="font-mono text-[0.68rem] uppercase tracking-[0.18em] text-foreground/50">
                   {type ? SCORE_TYPE_TITLES[type] ?? type : "Untyped"}
                 </p>
-                <p className="font-display text-2xl tracking-tight">
+                <p className="font-display text-2xl tracking-heading">
                   Score: {score ?? "—"}
                 </p>
                 {Array.isArray(description) && (

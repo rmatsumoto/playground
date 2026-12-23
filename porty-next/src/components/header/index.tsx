@@ -13,7 +13,7 @@ const Header = () => {
       <nav className="mx-auto flex w-full max-w-[72rem] flex-col items-start gap-2 px-6 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-6 sm:py-4 md:px-10">
         <Link
           href="/"
-          className="whitespace-nowrap font-display text-2xl leading-none tracking-tight transition-colors hover:text-accent"
+          className="whitespace-nowrap font-display text-2xl leading-none tracking-heading transition-colors hover:text-accent"
         >
           Ryota Matsumoto
         </Link>

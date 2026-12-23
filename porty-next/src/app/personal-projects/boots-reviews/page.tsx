@@ -59,7 +59,7 @@ const BootsReview = async () => {
                 <span className="font-mono text-[0.68rem] tracking-[0.18em] text-accent">
                   Total score - {totalScore(scores)}
                 </span>
-                <h3 className="font-display text-2xl leading-[1.1] tracking-tight">{title}</h3>
+                <h3 className="font-display text-2xl leading-[1.1] tracking-heading">{title}</h3>
                 <p className="text-sm leading-relaxed text-foreground/65">
                   {`${maker} - ${model}`}
                 </p>

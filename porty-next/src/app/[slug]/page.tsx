@@ -36,7 +36,7 @@ export default async function PostPage({
         >
           &#x2196; Index
         </Link>
-        <h1 className="mt-10 max-w-[18ch] font-display text-[clamp(2.5rem,7vw,5.5rem)] leading-[0.98] tracking-[-0.02em]">
+        <h1 className="mt-10 max-w-[18ch] font-display text-[clamp(2.5rem,7vw,5.5rem)] leading-[0.98] tracking-heading">
           {post.title}
         </h1>
         {post.subTitle && (
@@ -62,7 +62,7 @@ export default async function PostPage({
             </div>
           </aside>
 
-          <div className="prose prose-lg max-w-none prose-p:text-foreground/75 prose-headings:font-display prose-headings:tracking-tight prose-headings:text-foreground prose-strong:text-foreground prose-a:text-accent prose-blockquote:border-accent prose-blockquote:font-display prose-blockquote:not-italic prose-img:rounded-none md:col-span-8 md:col-start-5">
+          <div className="prose prose-lg max-w-none prose-p:text-foreground/75 prose-headings:font-display prose-headings:tracking-heading prose-headings:text-foreground prose-strong:text-foreground prose-a:text-accent prose-blockquote:border-accent prose-blockquote:font-display prose-blockquote:not-italic prose-img:rounded-none md:col-span-8 md:col-start-5">
             {Array.isArray(post.body) && <PortableText value={post.body} />}
           </div>
         </div>

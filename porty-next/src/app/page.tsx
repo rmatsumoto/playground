@@ -27,7 +27,7 @@ export default async function IndexPage() {
             &#x2198; {eyebrow}
           </p>
         )}
-        <h1 className="mt-8 max-w-[16ch] font-display text-[clamp(2.75rem,8.5vw,6.5rem)] leading-[0.95] tracking-[-0.02em]">
+        <h1 className="mt-8 max-w-[16ch] font-display text-[clamp(2.75rem,8.5vw,6.5rem)] leading-[0.95] tracking-heading">
           {title}
         </h1>
         {subTitle && (
@@ -44,7 +44,7 @@ export default async function IndexPage() {
             <p className="font-mono text-[0.68rem] uppercase tracking-[0.18em] text-foreground/50 md:col-span-3">
               &#x2198; Introduction
             </p>
-            <div className="prose prose-lg max-w-none prose-p:text-foreground/75 prose-headings:font-display prose-headings:tracking-tight prose-headings:text-foreground prose-strong:text-foreground prose-a:text-accent md:col-span-8 md:col-start-5">
+            <div className="prose prose-lg max-w-none prose-p:text-foreground/75 prose-headings:font-display prose-headings:tracking-heading prose-headings:text-foreground prose-strong:text-foreground prose-a:text-accent md:col-span-8 md:col-start-5">
               <PortableText value={body} />
             </div>
           </div>
@@ -60,7 +60,7 @@ export default async function IndexPage() {
                 &#x2198; Practice
               </p>
               {practiceIntro && (
-                <h2 className="font-display text-3xl leading-[1.1] tracking-tight md:col-span-8 md:col-start-5 md:text-4xl">
+                <h2 className="font-display text-3xl leading-[1.1] tracking-heading md:col-span-8 md:col-start-5 md:text-4xl">
                   {practiceIntro}
                 </h2>
               )}
@@ -75,7 +75,7 @@ export default async function IndexPage() {
                   <span className="font-mono text-[0.68rem] tracking-[0.18em] text-accent">
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <h3 className="mt-6 font-display text-2xl tracking-tight">
+                  <h3 className="mt-6 font-display text-2xl tracking-heading">
                     {name}
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-foreground/65">
@@ -101,7 +101,7 @@ export default async function IndexPage() {
                   key={`${company}-${i}`}
                   className="group flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-rule py-6 transition-colors first:border-t hover:text-accent"
                 >
-                  <span className="font-display text-3xl tracking-tight md:text-4xl">
+                  <span className="font-display text-3xl tracking-heading md:text-4xl">
                     {company}
                   </span>
                   <span className="font-mono text-[0.68rem] uppercase tracking-[0.18em] text-foreground/50 transition-colors group-hover:text-accent">

@@ -2,10 +2,10 @@
 @plugin "@tailwindcss/typography";
 
 :root {
-  /* Warm editorial paper + ink, with a deep pine accent. */
-  --background: #f4f1e8;
+  /* Neutral off-white paper + ink, with a deep pine accent. */
+  --background: #f9f9f9;
   --foreground: #15140f;
-  --surface: #eae5d8;
+  --surface: #efefef;
   --accent: #2e5949;
   --rule: rgba(21, 20, 15, 0.14);
 }
@@ -18,7 +18,8 @@
   --color-rule: var(--rule);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-  --font-display: var(--font-instrument-serif);
+  --font-display: var(--font-geist-sans);
+  --tracking-heading: -0.04em;
 }
 
 @media (prefers-color-scheme: dark) {
